@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T08:56:07Z",
-  "since": "2026-11-21T08:56:03.758011+00:00",
+  "generated_at": "2026-11-29T08:49:29Z",
+  "since": "2026-11-22T08:49:25.728211+00:00",
   "categories": [
     "hep-th"
   ],
@@ -11,9 +11,9 @@
     "status": "complete",
     "processed_fields": 0,
     "characters_this_run": 0,
-    "updated_at": "2026-11-28T08:56:47Z",
-    "titles": 168,
-    "abstracts": 168
+    "updated_at": "2026-11-29T08:50:07Z",
+    "titles": 160,
+    "abstracts": 160
   },
   "papers": [
     {
@@ -3950,209 +3950,6 @@
       "title_ja": "量子参照枠のFluctuationの理論からの一般化された秒法",
       "title_translator": "argos",
       "abstract_ja": "固定セミフィニト・アルゲブラの団結運転とリラクゼーションを経るブラックホールの外面の一般化法(GSL)を証明しています。 壁の影響力のある証拠 [arXiv:1105.3445] は、半定的な幾何学的幾何学的幾何学的幾何学的幾何学的な幾何学を仮定し、連続したhorizonの切口の代数に固定された親状態を制限します。 私たちは、代わりに、固定された服の外側のアルゲブラ上の状態を進化させます。 完全な特徴的なデータによって、同じ半古典的な外面は州オペレータの二重性を通して Heisenberg および Schrödinger 映像に類似した記述を両方支えます。 麻薬の地平線充電は量子時計の運動量です。そのコンジュゲートは読書を与えます。 モジュラー断面製品は、その痕跡に対する不利な密度演算子を認め、時計の貢献まで一般化されたエントロピーを再現します。 私達のアプローチは調整された分野の理論の熱力学を平行し、開いた外部のための量子チャネルの変動の理論(FT)を通してGSLを公式にします。 特定の動的仮定で3つの補完的な処方を開発します。 分離された単一運転および弛緩はモジュラー仕事、区域の利益にhorizonの吸収に関する物理的なプロセス最初の法およびデータ処理による相対的な不利な収縮を結合します。 タイム・ローカル記述は同時の単一運転および放散を収容します。 surprisalの2回の測定、密度オペレータの負のlogarithmは、完全な外部チャネルのためのFTを与えます。 単体でないチャンネルの補正を識別し、中間動的を解決することなく、単体進化のGSL境界を与えます。 あらゆるドレスチャージセクターを維持し、完全な忠実に服を着た参照状態を統一するリラクゼーション。 このFTプルーフでは単価が十分ですが、特定の進化に沿ってGSLは必要ありません。 境界は、エラーが消えて、finiteクロック幅で必要なものを定量化したときに、GSLを遅くクロック限界に確立します。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.29234",
-      "version": 1,
-      "title": "Möbius Fusion Algebra",
-      "abstract": "Given a pseudo-unitary modular tensor category $\\mathcal{C}$ with an anti-monoidal involution $\\mathsf{P}$, we define a generally non-commutative algebra from this data, which we call the Möbius fusion algebra $\\mathfrak{M}$ of $(\\mathcal{C},\\mathsf{P})$, in terms of ribbon graphs drawn on the Möbius band, where the orientation-reversal of the Möbius band acts on the graphs by $\\mathsf{P}$. We show that this algebra is semisimple, and give a formula for the dimensions of its simple modules, in terms of the modular $S$-matrix of $\\mathcal{C}$ and a certain set of quantities extracted from the action of $\\mathsf{P}$. This formula is expected to play the role of a non-orientable analogue of the Verlinde formula, in the context of Reshetikhin-Turaev-type topological quantum field theories on non-orientable manifolds.",
-      "authors": [
-        "Ippo Orii",
-        "Yuji Tachikawa"
-      ],
-      "categories": [
-        "math.QA",
-        "hep-th",
-        "math-ph",
-        "math.GT"
-      ],
-      "primary": "math.QA",
-      "published": "2026-11-22T05:12:11Z",
-      "updated": "2026-11-22T05:12:11Z",
-      "comment": "65 pages, many figures. Animated versions of the proofs of Propositions 4.23 and 5.6 are available at https://ippo0127.github.io/movies/mobius_prop4_23.html and https://ippo0127.github.io/movies/mobius_prop5_6.html",
-      "abs_url": "https://arxiv.org/abs/2611.29234",
-      "pdf_url": "https://arxiv.org/pdf/2611.29234",
-      "title_ja": "Möbius Fusion アルジェブラ",
-      "title_translator": "argos",
-      "abstract_ja": "擬似ユニットのモジュラーテンソルカテゴリを付与 $\\mathcal{C}$ 反モノイドの侵入を使って $\\mathsf{P}$, 我々 は、このデータから一般的に非計算の algebra を定義します。, 我々 は Möbius の融合 algebra を呼び出します。 $\\mathfrak{M}$ インフォメーション $(\\mathcal{C},\\mathsf{P})$、Möbiusバンドの方向反転がMöbiusバンドのグラフに作用するリボングラフの面で $\\mathsf{P}$。私達はこのalgebraが半単純であることを示し、モジュラーの面で、簡単なモジュールの次元のための方式を与えます $S$-matrixの $\\mathcal{C}$ そしてある一定の量は行為から抽出しました $\\mathsf{P}$. この式は、Verlinde式の非指向性アナログの役割を果たすと予想されます。Reshetikhin-Turaev-typeのトポロジカル量子フィールド理論は、非指向性のマニホールドのコンテキストで。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.29060",
-      "version": 1,
-      "title": "Exact stress-tensor fluctuations from conformal symmetry and black hole radiation",
-      "abstract": "Semiclassical gravity is sourced by the expectation value of the stress tensor, and it is reliable only if the fluctuations around this value are small. In two dimensions, conformal symmetry captures the essential physics of Hawking radiation in its s-wave sector and determines the mean value exactly, for any background and any quantum state. We show that it also determines the local fluctuations of the null components $T_{\\pm\\pm}$. The square of the stress tensor is defined by the operator product expansion, up to a multiple $α$ of $\\partial_\\pm^2T_{\\pm\\pm}$ that labels point-splitting prescriptions. Its transformation law under the conformal map to locally inertial coordinates gives the variance in closed form. The relative fluctuation scales as $1/c$, with $c$ the central charge. For the Schwarzschild black hole it is $22/5c$ for the Hawking flux at infinity, that of flat-space thermal radiation. At the horizon it is $-44α/3c$ for the outgoing flux and $(238+720α)/5c$ for the ingoing flux that drives the backreaction. Both reduce to $22/5c$ for $α=-3/10$, which corresponds to the Möbius-covariant prescription. For large $c$ these results support the semiclassical approximation.",
-      "authors": [
-        "José Navarro-Salas",
-        "Roberto Balbinot",
-        "Alessandro Fabbri"
-      ],
-      "categories": [
-        "hep-th",
-        "gr-qc"
-      ],
-      "primary": "hep-th",
-      "published": "2026-11-21T21:45:35Z",
-      "updated": "2026-11-21T21:45:35Z",
-      "comment": "13 pages, 1 table. 5 pages of main text and 8 pages of appendices",
-      "abs_url": "https://arxiv.org/abs/2611.29060",
-      "pdf_url": "https://arxiv.org/pdf/2611.29060",
-      "title_ja": "正式な対称と黒の穴の放射線からの正確な応力センサーの変動",
-      "title_translator": "argos",
-      "abstract_ja": "半級重力は、ストレステンソルの期待値によって供給され、この値の変動が小さい場合にのみ信頼性があります。 2つの次元では、コンフォーマルな対称性は、S波セクターにおけるホーキング放射線の重要な物理学をキャプチャし、任意の背景と量子状態のために、正確に平均値を決定します。 また、null コンポーネントのローカルの変動も決定します。 $T_{\\pm\\pm}$. 応力テナントの正方形はオペレータ プロダクト拡張によって、複数のまで定義されます $α$ インフォメーション $\\partial_\\pm^2T_{\\pm\\pm}$ そのラベルポイント分割処方. コンフィギュレーションマップの下のトランスフォーメーション法は、局所的な慣性座標にクローズされた形での分散を与えます。 相対的な変動スケールとして $1/c$と、 $c$ 中央料金 シュワルツシルドの黒い穴は、 $22/5c$ 無限のホーキングフラックスのために、フラットスペースの熱放射のそれ。 地平線ではあります $-44α/3c$ 外出フラックスと $(238+720α)/5c$ バックリアクションを駆動するインゴングフラックス用。 両方とも減らします $22/5c$ お問い合わせ $α=-3/10$、Möbius-covariant処方に対応する。 大きいのための $c$ これらの結果は、セミクラスの近似をサポートしています。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.29038",
-      "version": 1,
-      "title": "Unruh-like effects and correlation harvesting between particle detectors in uniform motion in (2+1)-dimensional Minkowski spacetime",
-      "abstract": "We study Gaussian-switched Unruh-DeWitt detectors coupled to a massless scalar field in the (2+1)-dimensional Minkowski vacuum and following four classes of uniformly accelerated trajectories: linear, catenary, cusped, and circular motion. We first determine how the single-detector transition probability and effective temperature depend on acceleration and the torsion-to-acceleration ratio $\\bar{b}$, whose continuous variation connects these four trajectory classes. We find that both quantities generally increase with acceleration, while their dependence on $\\bar{b}$ can become nonmonotonic depending on the energy gap. We also examine a correlation-harvesting protocol by two detectors following horizontally displaced copies of the same trajectory. Increasing acceleration or separation generally suppresses the harvested concurrence and quantum mutual information, but the extent of suppression at fixed acceleration depends strongly on the trajectory class. For each of the four trajectory classes, we identify regimes of genuine entanglement harvesting in which vacuum correlations alone suffice to entangle the detectors, while the communication contribution alone cannot overcome local noise.",
-      "authors": [
-        "Siwei Han",
-        "Zeinab Imani",
-        "Jun Feng",
-        "Robert B. Mann"
-      ],
-      "categories": [
-        "gr-qc",
-        "hep-th",
-        "quant-ph"
-      ],
-      "primary": "gr-qc",
-      "published": "2026-11-21T20:58:05Z",
-      "updated": "2026-11-21T20:58:05Z",
-      "comment": "33 pages, 16 figures, 2 tables",
-      "abs_url": "https://arxiv.org/abs/2611.29038",
-      "pdf_url": "https://arxiv.org/pdf/2611.29038",
-      "title_ja": "均一な動きの粒子の探知器間のunruhそっくりの効果そして相関の収穫(2+1)次元Minkowskiのスペーサ",
-      "title_translator": "argos",
-      "abstract_ja": "Gaussian-switched Unruh-DeWittディテクタは、(2+1)次元のMinkowski真空で、均一に加速された軌跡の4つのクラスに従った、無数のスカラーフィールドに相まっていました。 第一に、単層転写確率と有効な温度が加速度と対加速比に依存する方法を決定します。 $\\bar{b}$これらの4つの軌跡クラスを接続する連続的な変化。 量が加速度で一般的に増加していることがわかります。 $\\bar{b}$ エネルギーギャップに応じて非モノトニック化できます。 また、同一の軌跡の水平変位コピーに続く2つの検出器によって相関溶着プロトコルを調べます。 加速または分離の増加は、一般的に収穫された結束と量子相互情報を抑制しますが、固定加速時の抑制の程度は軌跡クラスに強く依存します。 それぞれの4つの軌跡クラスでは、真空の相関だけで検知器を絡み、コミュニケーションの貢献だけで局所的な騒音を克服することはできませんが、真空の相関だけでは、本物の三角形の収穫量を識別します。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.29000",
-      "version": 1,
-      "title": "Finite-Temperature Stabilization of a KKLT Modulus in Three-Dimensional Lattice Simulations",
-      "abstract": "We investigate the cosmological stabilization of a KKLT modulus through three-dimensional Langevin lattice simulations incorporating an evolving thermal bath, dissipation, spatial gradients, and stochastic fluctuations. While the spatially averaged modulus closely follows homogeneous evolution away from the capture threshold, near-critical trajectories linger near the unstable potential barrier for approximately one e-fold, allowing long-wavelength fluctuations to undergo tachyonic amplification and drive localized regions across the barrier even as the mean field turns back toward the stabilized vacuum. Linear Langevin theory reproduces the fluctuation growth, while convergence tests identify a narrow stochastic layer in which the barrier-crossing fraction shows no systematic dependence on the discretization at a fixed effective distance from the threshold. These results demonstrate that capture of the spatially averaged modulus does not guarantee that every spatial region remains within the stabilizing barrier.",
-      "authors": [
-        "Saya Mahmoudi",
-        "Furkan Utku Biber",
-        "Hyukjung Kim",
-        "Heeseung Zoe"
-      ],
-      "categories": [
-        "hep-th",
-        "astro-ph.CO"
-      ],
-      "primary": "hep-th",
-      "published": "2026-11-21T19:18:19Z",
-      "updated": "2026-11-21T19:18:19Z",
-      "comment": "",
-      "abs_url": "https://arxiv.org/abs/2611.29000",
-      "pdf_url": "https://arxiv.org/pdf/2611.29000",
-      "title_ja": "3次元格子シミュレーションにおけるKKLT係数の有限温度安定化",
-      "title_translator": "argos",
-      "abstract_ja": "進化する熱湯、放散、空間グラデーション、ストキャスカルな変動を取り入れた三次元ランゲビン格子シミュレーションにより、KKLT係数の共生を調査しています。 空間的に平均されたモジュルは、キャプチャのしきい値から離れた均質な進化を密接に追随する一方で、ほぼ重要なトラジェクショナルなトラジェクショナル・リンガーは、約1つのeフォールドの不安定な潜在的な障壁の近くにありながら、長期の変動によりタキソニックな増幅を受け、バリア全体にローカライズされた領域を駆動することを可能にします。 リニアランゲビン理論は変動成長を再現しますが、コンバージェンステストは、バリア横断の断層が、境界から固定された有効な距離での分裂に対する系統的な依存を示す狭い確率層を特定します。 これらの結果は、空間的に平均された係数のキャプチャは、すべての空間領域が安定化バリア内で残っていることを保証するものではありません。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.28989",
-      "version": 1,
-      "title": "Anti-de Sitter charges and maximal Cauchy hypersurfaces",
-      "abstract": "We construct conserved charges of asymptotic symmetries for negative-cosmological-constant vacuum spacetimes from the Neumann data for the Hamiltonian and momentum constraints on maximal conformally-compact Cauchy hypersurfaces. This gives a general and canonical initial value treatment of charges for vacuum spacetimes with timelike conformal boundary.",
-      "authors": [
-        "A. Rod Gover",
-        "Jarosław Kopiński",
-        "Andrew Waldron"
-      ],
-      "categories": [
-        "gr-qc",
-        "hep-th",
-        "math.DG"
-      ],
-      "primary": "gr-qc",
-      "published": "2026-11-21T19:02:38Z",
-      "updated": "2026-11-21T19:02:38Z",
-      "comment": "26 pages",
-      "abs_url": "https://arxiv.org/abs/2611.28989",
-      "pdf_url": "https://arxiv.org/pdf/2611.28989",
-      "title_ja": "アンチデシッター充電と最大キャウシーハイパー表面",
-      "title_translator": "argos",
-      "abstract_ja": "ハミルトニアンのNeumannデータからネコロジー・コンスタント・真空スペースタイムと、最大正式コンフィギュレーション・カウキー・ハイパースバルスに関する最大的コンフィギュレーションのコンフィギュレーションのコンフィギュレーション・コンステンド・コンステンド・コンステンド・コンステンド・コンステンド・コンステンド・コンポストのアシンプトティック・シンメトリーズの費用を建設しました。 これにより、真空スペーサの費用の一般的な正式な初期値処理をタイムピースのコンフィギュレーション境界で行います。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.28884",
-      "version": 1,
-      "title": "Thermodynamics of hard wall model of AdS/QCD at finite chemical potential with Gauss-Bonnet corrections",
-      "abstract": "We study the confinement/deconfinement transition of the hard wall model of AdS/QCD at finite quark density in five-dimensional Einstein--Maxwell--Gauss--Bonnet gravity, with the back-reaction of the quark matter on the geometry included. The deconfined phase is a charged Gauss--Bonnet black hole, and the confined phase is thermally charged AdS cut off in the infrared. The infrared value of the gauge field, which Lee, Park and Sin fixed by requiring a consistent quark number, becomes a function of the Gauss--Bonnet coupling. We obtain the transition line in closed form at fixed quark chemical potential and at fixed quark number density. At fixed density the transition passes through a region where the two phases coexist. A negative Gauss--Bonnet coupling raises the transition temperature and extends the confined phase to higher density. A value inside the causality bound gives a transition temperature at zero density close to the lattice value. In the dense confined phase we compute the masses and decay constants of the $ρ$ meson and its radial excitations. All masses increase with density. A WKB analysis relates the increase to a shorter effective size of the confining region, and at nuclear density the $ρ$ mass rises by about one percent.",
-      "authors": [
-        "Dharm Veer Singh",
-        "Shobhit Sachan"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary": "hep-th",
-      "published": "2026-11-21T16:01:00Z",
-      "updated": "2026-11-21T16:01:00Z",
-      "comment": "29 pages,",
-      "abs_url": "https://arxiv.org/abs/2611.28884",
-      "pdf_url": "https://arxiv.org/pdf/2611.28884",
-      "title_ja": "Gauss-Bonnetの訂正と有限化学のAdS/QCDの堅い壁のモデルの熱力学",
-      "title_translator": "argos",
-      "abstract_ja": "5次元Einstein--Maxwell--Gauss---Bonnet重力で有限クォーク密度のAdS/QCDの堅い壁のモデルのconfinement/deconfinementの転移を、含まれている幾何学上のクォークの問題の背部反作用と調査します。 分解されたフェーズは満たされたGauss--ボンネットの黒い穴であり、限られたフェーズは赤外線で断ち切られる熱的に満たされたAdSです。 一貫したクォーク番号を要求することによって固定されるLee、ParkおよびSinのゲージ フィールドの赤外線価値はガウス-ボンネットのカップリングの機能になります。 固定クォーク化学電位および固定クォーク数密度の閉鎖した形態の転移ラインを得ます。 固定密度では、2つのフェーズが共存する領域を通過します。 負のガウス - ボンネットカップリングは、トランジション温度を上げ、限られたフェーズをより高い密度に拡張します。 気道の境界内にある値は、格子値に近いゼロ密度で遷移温度を与えます。 密閉フェーズでは、質量と腐敗率を計算します。 $ρ$ メイソンとその半径励起。 すべての質量は密度の増加します。 WKB分析は、精製領域のより短い有効サイズの増加と核密度の上昇を関連付けます $ρ$ 質量が約1パーセント上昇します。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.28780",
-      "version": 1,
-      "title": "Massive Particles in Carrollian Holography",
-      "abstract": "Understanding how massive particles are encoded in boundary operators is a central problem in Carrollian holography. We construct a three-dimensional Carrollian description of a massive scalar in four-dimensional flat spacetime, together with an explicit bulk-to-boundary integral transform. In this construction, nonzero mass requires infinitely many linearly independent primary states, while the absence of bulk spin imposes relations among their descendants. We show that these relations are equivalent to null-state decoupling and give a local constraint on the boundary fields. The integral transform preserves the full Poincaré symmetry and maps bulk scalar data to fields satisfying this constraint. We also obtain two- and three-point functions and the associated formal operator product expansion coefficients. The integral transform evaluates bulk data at complex momenta, making analytic continuation essential in Lorentzian signature. This construction provides a concrete starting point for relating massive scattering amplitudes to Carrollian correlators and for reconstructing bulk fields from boundary data.",
-      "authors": [
-        "Bin Chen",
-        "Zezhou Hu",
-        "Reiko Liu",
-        "Wen-Jie Ma"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary": "hep-th",
-      "published": "2026-11-21T12:53:34Z",
-      "updated": "2026-11-21T12:53:34Z",
-      "comment": "27 pages",
-      "abs_url": "https://arxiv.org/abs/2611.28780",
-      "pdf_url": "https://arxiv.org/pdf/2611.28780",
-      "title_ja": "カルロリアンホログラフィーにおける多量の粒子",
-      "title_translator": "argos",
-      "abstract_ja": "境界演算子で大規模な粒子がエンコードされているかを理解することは、カルロリアンホログラフィーの中央問題です。 四次元平面空間における大規模なスカラーの3次元カルロリアンの説明を組み立て、明示的なバルク・ツー・バウンド・インテグレーション・トランスで行います。 この構造では、非ゼロ質量は、無限に多くの線形独立した第一次状態を必要としますが、バルクスピンの欠如は、子孫間の関係を課します。 これらの関係は、null-stateデカップリングと同等であり、境界フィールドにローカル制約を与えることを示しています。 インテグレートトランスは、Poincaréのシンメトリーを完全に保存し、この制約を満たすフィールドにバルクスカラーデータをマップします。 また、2点と3点の関数と関連する正式なオペレータ製品拡張係数を取得します。 統合トランスフォーメーションは、複雑なモーメントでバルクデータを評価し、Lorentzianシグネチャで分析的な継続を不可欠とします。 この構造は、カルロリアンの相関に対する大規模な散乱の振幅に関する具体的な出発点を提供し、境界データからバルクフィールドを再構築するための具体的な出発点を提供します。",
-      "abstract_translator": "argos"
-    },
-    {
-      "id": "2611.28735",
-      "version": 1,
-      "title": "Relativistic Hydrodynamics as an Intersection Problem",
-      "abstract": "Ideal relativistic hydrodynamics admits a covariant description as an intersection problem in a symplectic space associated with spacetime. The independent fields are differential forms of degrees 0,1,3,4. Spacetime diffeomorphisms and shifts of the momentum one-form act Hamiltonianly; the zero locus of their moment map is a coisotropic subvariety encoding the transport equations. The spacetime metric and equation of state determine a Lagrangian submanifold, whose intersection with the coisotropic subvariety is precisely the Lichnerowicz--Carter system. We explain the geometric meaning of the canonical flow parameter, derive circulation and Ertel invariants directly from the constraints, and identify energy--momentum conservation with covariance of the constitutive Lagrangian. The nonrelativistic limit and a relation of entropy-level helicity to split Calabi--Yau geometry are briefly indicated.",
-      "authors": [
-        "Nikita Nekrasov",
-        "Paul Wiegmann"
-      ],
-      "categories": [
-        "hep-th",
-        "gr-qc",
-        "math-ph"
-      ],
-      "primary": "hep-th",
-      "published": "2026-11-21T11:11:52Z",
-      "updated": "2026-11-21T11:11:52Z",
-      "comment": "9 pages",
-      "abs_url": "https://arxiv.org/abs/2611.28735",
-      "pdf_url": "https://arxiv.org/pdf/2611.28735",
-      "title_ja": "断面問題としての相対的流体力学",
-      "title_translator": "argos",
-      "abstract_ja": "理想の再現性のある流体力学は、宇宙空間に関連した対称空間における交差問題として、コヴァリアントの説明を認める。 独立したフィールドは、度 0,1,3,4 の異なる形式です。 宇宙時間差異主義とモーメントムワンフォームのシフトはハミルトニアン; それらの瞬間マップのゼロローカスは、輸送式をエンコーディングするコソトロピック微分です。 状態の間隔メトリックと式は、コソトロピックサブバリティとの交差点が正確にLichnerowicz-CarterシステムであるLagrangianサブマニホールドを決定します。 対称フローパラメータの幾何学的意味を説明します。, 導き出された循環とエルテルの不変性物質は、直接制約から, 構成的ラグランジアンの共和性でエネルギー・量節の保全を識別. 比類のない限界と、Calabi--Yau ジオメトリを分割するエントロピーレベルのヘリシティの関係が簡単に示されます。",
       "abstract_translator": "argos"
     }
   ]
